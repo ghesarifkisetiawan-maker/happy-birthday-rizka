@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Rizka ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 300;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 25px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.7;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff5e78;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff2f55;
+      transform: scale(1.05);
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+
+    /* Animasi hati */
+    .heart {
+      position: fixed;
+      top: -10px;
+      color: #ff4d6d;
+      font-size: 20px;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Musik -->
+  <audio autoplay loop>
+    <source src="about-you.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <div class="container">
+    <h1>🎉 Happy Birthday, Rizka 🎂</h1>
+    <h2>To the girl who means everything to me 💕</h2>
+
+    <div class="card">
+      <p>
+        Happy birthday, my love ❤️  
+        On this special day, I just want you to know how grateful I am to have you in my life.
+        You’re not just my girlfriend, you’re my best friend, my safe place, and my favorite person.
+      </p>
+
+      <p>
+        Terima kasih sudah selalu ada, sudah sabar, dan sudah mencintai aku apa adanya.
+        Semoga di umur yang baru ini, semua mimpi kamu pelan-pelan jadi nyata.
+        And I hope I can always be right there, cheering you on, loving you endlessly.
+      </p>
+
+      <p>
+        I love you, Rizka.  
+        More than words, more than distance, more than anything 🤍
+      </p>
+
+      <button onclick="showMessage()">Klik hadiah kecil 🎁</button>
+
+      <div id="secret" class="hidden">
+        <p>
+          Kalau dunia lagi capek, remember this:  
+          kamu selalu punya aku. Always. 💖
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      Made with love, just for you 💌
+    </footer>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("secret").style.display = "block";
+    }
+
+    // Hati jatuh
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }, 300);
+  </script>
+
+</body>
+</html>
